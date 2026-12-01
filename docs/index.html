@@ -54,11 +54,12 @@
     .card{display:flex;flex-direction:column;background:#fff;border:1px solid #e9e3dd;border-radius:20px;padding:25px;box-shadow:0 7px 24px #33201908}
     .card h3{font-size:21px;margin:0 0 8px;letter-spacing:-.035em}.card p{color:#6b6870;font-size:14px;margin:0}
     .notes{background:#fff;border:1px solid #e9e3dd;border-radius:20px;padding:26px 29px;min-height:110px;color:#45434a}.notes p{margin:0 0 18px}.notes p:last-child,.notes ul:last-child{margin-bottom:0}.notes h3{font-size:18px;margin:24px 0 12px}.notes ul{margin:0 0 18px;padding-left:22px;line-height:1.6}.notes li+li{margin-top:5px}.more{display:inline-flex;margin-top:18px;color:#a81f2c;font-weight:750;text-decoration:none}.more:hover{text-decoration:underline}
-    footer{border-top:1px solid #e7e1d9;padding:30px 0 46px;color:#77737a;font-size:13px}footer .wrap{display:flex;justify-content:space-between;gap:20px}footer a{text-decoration:none;color:#a81f2c}
+    footer{border-top:1px solid #e7e1d9;padding:30px 0 46px;color:#77737a;font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:20px}footer a{text-decoration:none;color:#a81f2c}
+    footer details{margin-top:12px;max-width:70ch;color:#68656b}footer summary{width:fit-content;cursor:pointer}footer summary:hover,footer details a{text-decoration:underline}
     @media(max-width:800px){.hero{padding:58px 0 50px;grid-template-columns:1fr}.feature-cards{grid-template-columns:1fr}.hero-art{display:none}nav{gap:13px;font-size:13px}}
     @media(max-width:640px) and (min-width:481px){.desktop-downloads .download-option{flex-wrap:wrap}.desktop-downloads .action{flex-basis:100%}}
     @media(max-width:560px){.store-downloads{grid-template-columns:1fr}.store-downloads article.download-option>div{display:flex;flex:1;align-items:center;justify-content:space-between;gap:10px}}
-    @media(max-width:480px){.wrap{width:min(100% - 32px,1120px)}.top{min-height:68px}nav a:first-child{display:none}.notes,.card{padding:21px}footer .wrap{flex-direction:column}
+    @media(max-width:480px){.wrap{width:min(100% - 32px,1120px)}.top{min-height:68px}nav a:first-child{display:none}.notes,.card{padding:21px}.footer-row{flex-direction:column}
       .desktop-downloads{grid-template-columns:1fr}.download-apk{flex-wrap:wrap}.download-apk .action{flex-basis:100%}
     }
   </style>
@@ -132,7 +133,17 @@
     </section>
     <section id="changes" class="wrap"><h2>Что изменилось</h2><p class="section-intro">Заметки к последнему опубликованному выпуску.</p><div class="notes" id="release-notes"><p>В KifuClip 1.0.1:</p><ul><li>Улучшен мобильный редактор: больше места для доски, компактные меню и удобное переключение панелей.</li><li>Исправлена компоновка на телефонах и планшетах в обеих ориентациях.</li><li>Упрощены инструменты редактирования, добавлены счётчики захваченных камней и настройка клика по камню.</li><li>Улучшены масштабирование дерева вариантов и навигация.</li><li>Расширены настройки экспорта: отступы, форматы бумаги и размер камней для PDF и печати.</li><li>В массовой обработке можно пропускать неисправимые SGF, объединять доски разных размеров и открывать папки результатов.</li></ul></div></section>
     <section id="history" class="wrap"><h2>Все выпуски</h2><p class="section-intro">Предыдущие версии, файлы и контрольные суммы хранятся в GitHub Releases.</p><a class="more" href="https://github.com/Sanchello69/KifuClip-releases/releases">Смотреть архив выпусков →</a></section>
-  </main><footer><div class="wrap"><span>© KifuClip</span><a href="https://github.com/Sanchello69/KifuClip-releases/releases">GitHub Releases</a></div></footer>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="footer-row"><span>© KifuClip</span><a href="https://github.com/Sanchello69/KifuClip-releases/releases">GitHub Releases</a></div>
+      <details>
+        <summary>Лицензии компонентов</summary>
+        <p><a href="https://huggingface.co/kaya-go/moku-v4">Moku v4</a> — модель проекта kaya-go для распознавания доски го. Веса модели распространяются без изменений на условиях <a href="licenses/AGPL-3.0.txt" hreflang="en">GNU AGPL v3</a>. Модель предоставляется без гарантий.</p>
+        <p>ONNX Runtime 1.22.0 — движок для запуска модели. © Microsoft Corporation. <a href="licenses/onnxruntime-MIT.txt" hreflang="en">Лицензия MIT</a>.</p>
+      </details>
+    </div>
+  </footer>
   <script>
     const apiUrl = 'https://api.github.com/repos/Sanchello69/KifuClip-releases/releases/latest';
     function updateDownload(id, asset, label) {
