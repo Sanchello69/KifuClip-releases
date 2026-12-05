@@ -48,7 +48,6 @@
     .icon{display:grid;place-items:center;flex:0 0 36px;height:36px;border-radius:10px;background:#f7ebeb;color:#ad2330}.icon svg{width:20px;height:20px;fill:currentColor}
     .action{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;min-height:44px;margin-left:auto;padding:8px 11px;border:1px solid #e5c4c8;border-radius:9px;background:#fff;color:#a51d2a;text-decoration:none;font-weight:750;font-size:13px;text-align:center}
     .action:hover,.action:focus-visible{background:#f7ebeb}.download-apk .action{background:#b92332;border-color:#b92332;color:#fff}.download-apk .action:hover,.download-apk .action:focus-visible{background:#971b27}
-    .action.disabled,.download-apk .action.disabled{background:#f0eeeb;border-color:#f0eeeb;color:#625e65;cursor:default}
     .notice{font-size:13px;color:#625e65;margin:9px 0 0}
     .feature-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
     .card{display:flex;flex-direction:column;background:#fff;border:1px solid #e9e3dd;border-radius:20px;padding:25px;box-shadow:0 7px 24px #33201908}
@@ -71,7 +70,9 @@
     <!-- При публикации обновите версию, дату, ссылки и заметки в HTML, чтобы выпуск был доступен без JavaScript. -->
     <section id="downloads" class="wrap" aria-labelledby="downloads-heading">
       <h2 id="downloads-heading">Скачать KifuClip</h2>
-      <div class="release-band" data-release-updated-at="2026-11-14T19:42:35Z"><div><strong id="release-title">KifuClip 1.0.1</strong><p id="release-date">Опубликован <time datetime="2026-11-14T15:23:52Z">14 ноября 2026 г.</time></p></div><span class="badge" id="release-status">v1.0.1</span></div>
+      <div class="release-band"><div><strong id="release-title">KifuClip 1.0.7</strong><p id="release-date">Опубликован <time datetime="2026-12-01T09:49:47Z">1 декабря 2026 г.</time></p></div><span class="badge" id="release-status">v1.0.7</span></div>
+
+      <p class="notice"><a href="https://github.com/Sanchello69/KifuClip-releases/releases/latest">Последний выпуск на GitHub</a></p>
 
       <section class="download-group" aria-labelledby="desktop-downloads-heading">
         <h3 id="desktop-downloads-heading">Для компьютера</h3>
@@ -79,12 +80,12 @@
           <article class="download-option">
             <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 4.5 10.5 3v8H2zm9.5-1.6L22 1.4V11H11.5zM2 12h8.5v8L2 18.5zm9.5 0H22v9.6l-10.5-1.5z"/></svg></span>
             <div><h4>Windows</h4><p>x64 и ARM64</p></div>
-            <a class="action" id="windows-link" href="https://github.com/Sanchello69/KifuClip-releases/releases/download/v1.0.1/KifuClip.1.0.1.exe">Скачать EXE</a>
+            <a class="action" id="windows-link" href="https://github.com/Sanchello69/KifuClip-releases/releases/download/v1.0.7/KifuClip.1.0.7.exe">Скачать EXE</a>
           </article>
           <article class="download-option">
             <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16.7 1c.1 1.3-.4 2.6-1.2 3.5-.9 1-2.1 1.6-3.3 1.5-.2-1.2.4-2.5 1.2-3.4C14.3 1.6 15.6 1 16.7 1zM20.5 17.2c-.5 1.2-.8 1.8-1.5 2.8-1 1.4-2.3 3.1-4 3.1-1.4 0-1.8-.9-3.7-.9s-2.3.9-3.7.9c-1.6 0-2.9-1.5-3.9-2.9C1 16.3.5 10.9 2.2 8.3c1.2-1.8 3-2.8 4.8-2.8 1.5 0 2.4.9 3.7.9 1.2 0 2-.9 3.7-.9 1.5 0 3.1.8 4.3 2.1-3.8 2.1-3.2 7.6 1.8 9.6z"/></svg></span>
             <div><h4>macOS</h4></div>
-            <a class="action" id="macos-link" href="https://github.com/Sanchello69/KifuClip-releases/releases/download/v1.0.1/KifuClip.1.0.1.pkg">Скачать PKG</a>
+            <a class="action" id="macos-link" href="https://github.com/Sanchello69/KifuClip-releases/releases/download/v1.0.7/KifuClip.1.0.7.pkg">Скачать PKG</a>
           </article>
         </div>
         <p class="notice">Установщики для Windows и macOS пока не подписаны сертификатом издателя.</p>
@@ -95,7 +96,7 @@
         <article class="download-option download-apk">
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.2 7.7h11.6a1 1 0 0 1 1 1v8.5a1 1 0 0 1-1 1h-1.3V21a1 1 0 0 1-2 0v-2.8h-5V21a1 1 0 0 1-2 0v-2.8H6.2a1 1 0 0 1-1-1V8.7a1 1 0 0 1 1-1m-3 1a1 1 0 0 1 1 1v6a1 1 0 0 1-2 0v-6a1 1 0 0 1 1-1m17.6 0a1 1 0 0 1 1 1v6a1 1 0 0 1-2 0v-6a1 1 0 0 1 1-1M6 6.8a6.3 6.3 0 0 1 2.3-3.6L7.2 1.4l.8-.5 1.2 1.8a7.3 7.3 0 0 1 5.6 0L16 .9l.8.5-1.1 1.8A6.3 6.3 0 0 1 18 6.8zm3.2-2.2a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6m5.6 0a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6"/></svg></span>
           <div><h4>Прямая загрузка</h4><p>Подписанный APK для установки вручную</p></div>
-          <a class="action" id="android-link" href="https://github.com/Sanchello69/KifuClip-releases/releases/download/v1.0.1/KifuClip.1.0.1.apk">Скачать APK</a>
+          <a class="action" id="android-link" href="https://github.com/Sanchello69/KifuClip-releases/releases/download/v1.0.7/KifuClip.1.0.7.apk">Скачать APK</a>
         </article>
         <div class="download-options store-downloads">
           <a class="download-option store-link" id="rustore-link" href="https://www.rustore.ru/catalog/app/app.kifuclip.mobile" aria-label="Открыть KifuClip в RuStore">
@@ -131,7 +132,7 @@
         </article>
       </div>
     </section>
-    <section id="changes" class="wrap"><h2>Что изменилось</h2><p class="section-intro">Заметки к последнему опубликованному выпуску.</p><div class="notes" id="release-notes"><p>В KifuClip 1.0.1:</p><ul><li>Улучшен мобильный редактор: больше места для доски, компактные меню и удобное переключение панелей.</li><li>Исправлена компоновка на телефонах и планшетах в обеих ориентациях.</li><li>Упрощены инструменты редактирования, добавлены счётчики захваченных камней и настройка клика по камню.</li><li>Улучшены масштабирование дерева вариантов и навигация.</li><li>Расширены настройки экспорта: отступы, форматы бумаги и размер камней для PDF и печати.</li><li>В массовой обработке можно пропускать неисправимые SGF, объединять доски разных размеров и открывать папки результатов.</li></ul></div></section>
+    <section id="changes" class="wrap"><h2>Что изменилось</h2><p class="section-intro">Заметки к последнему опубликованному выпуску.</p><div class="notes" id="release-notes"><p>В KifuClip 1.0.7:</p><ul><li>Экспорт выбранных позиций по листам в ZIP-архив с PNG.</li><li>Настраиваемые подписи с четырёх сторон доски и поддержка многострочных подписей.</li><li>Упрощены окна экспорта PDF и печати, исправлено открытие окна «Листы» на macOS и Windows.</li><li>Кнопка «Посмотреть выпуск» в приложении теперь открывает сайт загрузок.</li></ul></div></section>
     <section id="history" class="wrap"><h2>Все выпуски</h2><p class="section-intro">Предыдущие версии, файлы и контрольные суммы хранятся в GitHub Releases.</p><a class="more" href="https://github.com/Sanchello69/KifuClip-releases/releases">Смотреть архив выпусков →</a></section>
   </main>
   <footer>
@@ -146,19 +147,17 @@
   </footer>
   <script>
     const apiUrl = 'https://api.github.com/repos/Sanchello69/KifuClip-releases/releases/latest';
-    function updateDownload(id, asset, label) {
+    const latestReleaseUrl = 'https://github.com/Sanchello69/KifuClip-releases/releases/latest';
+    const downloadPrefix = 'https://github.com/Sanchello69/KifuClip-releases/releases/download/';
+    function updateDownload(id, assets, tag, label) {
       const link = document.getElementById(id);
-      if (!asset) {
-        link.removeAttribute('href');
-        link.textContent = 'Скоро';
-        link.classList.add('disabled');
-        link.setAttribute('aria-disabled', 'true');
-        return;
-      }
-      link.href = asset.browser_download_url;
-      link.textContent = 'Скачать ' + label;
-      link.classList.remove('disabled');
-      link.removeAttribute('aria-disabled');
+      const filename = 'KifuClip.' + tag.slice(1) + '.' + label.toLowerCase();
+      const url = downloadPrefix + tag + '/' + filename;
+      const asset = assets.find(item =>
+        item && item.name === filename && item.browser_download_url === url
+      );
+      link.href = asset ? url : latestReleaseUrl;
+      link.textContent = asset ? 'Скачать ' + label : 'Открыть выпуск';
     }
     function renderNotes(markdown) {
       const notes = document.getElementById('release-notes');
@@ -211,15 +210,18 @@
         if (!response.ok) return;
         const release = await response.json();
         const status = document.getElementById('release-status');
-        const releaseBand = status.closest('.release-band');
-        if (!release.tag_name || (
-          release.tag_name === status.textContent &&
-          release.updated_at === releaseBand.dataset.releaseUpdatedAt
-        )) return;
+        const tag = release?.tag_name;
+        if (typeof tag !== 'string' || !/^v\d+\.\d+\.\d+$/.test(tag) ||
+          !Array.isArray(release.assets) || release.draft || release.prerelease) return;
+        const version = value => value.slice(1).split('.').map(Number);
+        const current = version(status.textContent);
+        const next = version(tag);
+        const difference = next.map((part, index) => part - current[index]).find(value => value !== 0);
+        if (difference < 0) return;
 
         document.getElementById('release-title').textContent = release.name || release.tag_name;
         const date = document.getElementById('release-date');
-        if (release.published_at) {
+        if (typeof release.published_at === 'string' && !Number.isNaN(Date.parse(release.published_at))) {
           const time = document.createElement('time');
           time.dateTime = release.published_at;
           time.textContent = new Intl.DateTimeFormat('ru-RU', {
@@ -229,24 +231,17 @@
         } else {
           date.textContent = 'Опубликованный выпуск';
         }
-        status.textContent = release.tag_name;
-        const assets = release.assets || [];
-        updateDownload('windows-link', assets.find(asset => /\.exe$/i.test(asset.name)), 'EXE');
-        updateDownload('macos-link', assets.find(asset => /\.pkg$/i.test(asset.name)), 'PKG');
-        updateDownload('android-link', assets.find(asset => /\.apk$/i.test(asset.name)), 'APK');
-        renderNotes(release.body);
+        status.textContent = tag;
+        updateDownload('windows-link', release.assets, tag, 'EXE');
+        updateDownload('macos-link', release.assets, tag, 'PKG');
+        updateDownload('android-link', release.assets, tag, 'APK');
+        renderNotes(typeof release.body === 'string' ? release.body : '');
       } catch {
         // При недоступности GitHub страница показывает опубликованный HTML.
       }
     }
 
-    window.addEventListener('load', () => {
-      if ('requestIdleCallback' in window) {
-        requestIdleCallback(refreshLatestRelease, {timeout: 2000});
-      } else {
-        setTimeout(refreshLatestRelease, 0);
-      }
-    }, {once: true});
+    refreshLatestRelease();
   </script>
 </body>
 </html>
