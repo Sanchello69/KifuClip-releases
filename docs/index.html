@@ -21,13 +21,11 @@
     .mark:before,.mark:after{content:"";width:17px;height:17px;border-radius:50%;position:absolute;box-shadow:0 2px 4px #2f152840}
     .mark:before{background:#18191d;left:8px;top:9px}.mark:after{background:#fffdfa;right:7px;bottom:8px}
     nav{display:flex;gap:26px;font-size:14px;font-weight:650}nav a{text-decoration:none;color:#5a5860}nav a:hover,nav a:focus-visible{color:#b92332}
-    .hero{padding:86px 0 74px;display:grid;grid-template-columns:1.4fr .6fr;align-items:center;gap:30px}
+    .hero{padding:64px 0 56px;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(24px,4vw,48px)}
     h1{font-size:clamp(55px,8vw,104px);letter-spacing:-.075em;line-height:.98;margin:19px 0 22px}
     h1 span{display:block;font-size:clamp(24px,4.5vw,45px);letter-spacing:-.045em;line-height:1.15;margin-top:12px}
     .lead{font-size:clamp(18px,2.2vw,22px);line-height:1.55;color:#51515b;max-width:650px;margin:0}
-    .hero-art{height:260px;position:relative;display:grid;place-items:center}
-    .board{width:210px;height:210px;border:1px solid #dfd4c7;background:repeating-linear-gradient(0deg,transparent 0 25px,#e9dcd0 26px 27px),repeating-linear-gradient(90deg,transparent 0 25px,#e9dcd0 26px 27px);transform:rotate(-12deg);border-radius:12px;opacity:.9}
-    .stone{position:absolute;border-radius:50%;width:106px;height:106px;box-shadow:0 14px 25px #271c2135}.stone.dark{background:radial-gradient(circle at 33% 25%,#66686b,#191a1c 65%);left:19%;top:17%}.stone.light{background:radial-gradient(circle at 30% 20%,#fff,#e2ddd6 70%);right:13%;bottom:16%}
+    .hero-image{display:block;width:100%;height:auto;border:1px solid #e7e1d9;border-radius:20px;box-shadow:0 12px 32px #33201912}
     section{padding:36px 0 72px}h2{font-size:clamp(31px,4vw,45px);letter-spacing:-.055em;margin:0 0 10px}p{line-height:1.6}.section-intro{color:#68656b;margin:0 0 25px}
     .release-band{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 18px;background:#24232a;color:#fff;padding:14px 18px;border-radius:14px;margin-top:18px}
     .release-band strong{font-size:19px;letter-spacing:-.025em}.release-band p{margin:3px 0 0;color:#c5c0c3;font-size:14px}.badge{display:inline-flex;align-items:center;white-space:nowrap;background:#ffffff1b;border:1px solid #ffffff31;border-radius:100px;padding:8px 13px;font-size:12px;font-weight:750}
@@ -55,7 +53,7 @@
     .notes{background:#fff;border:1px solid #e9e3dd;border-radius:20px;padding:26px 29px;min-height:110px;color:#45434a}.notes p{margin:0 0 18px}.notes p:last-child,.notes ul:last-child{margin-bottom:0}.notes h3{font-size:18px;margin:24px 0 12px}.notes ul{margin:0 0 18px;padding-left:22px;line-height:1.6}.notes li+li{margin-top:5px}.more{display:inline-flex;margin-top:18px;color:#a81f2c;font-weight:750;text-decoration:none}.more:hover{text-decoration:underline}
     footer{border-top:1px solid #e7e1d9;padding:30px 0 46px;color:#77737a;font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:20px}footer a{text-decoration:none;color:#a81f2c}
     footer details{margin-top:12px;max-width:70ch;color:#68656b}footer summary{width:fit-content;cursor:pointer}footer summary:hover,footer details a{text-decoration:underline}
-    @media(max-width:800px){.hero{padding:58px 0 50px;grid-template-columns:1fr}.feature-cards{grid-template-columns:1fr}.hero-art{display:none}nav{gap:13px;font-size:13px}}
+    @media(max-width:800px){.hero{padding:38px 0 26px;grid-template-columns:minmax(0,1fr);gap:24px}.feature-cards{grid-template-columns:1fr}nav{gap:13px;font-size:13px}}
     @media(max-width:640px) and (min-width:481px){.desktop-downloads .download-option{flex-wrap:wrap}.desktop-downloads .action{flex-basis:100%}}
     @media(max-width:560px){.store-downloads{grid-template-columns:1fr}.store-downloads article.download-option>div{display:flex;flex:1;align-items:center;justify-content:space-between;gap:10px}}
     @media(max-width:480px){.wrap{width:min(100% - 32px,1120px)}.top{min-height:68px}nav a:first-child{display:none}.notes,.card{padding:21px}.footer-row{flex-direction:column}
@@ -66,7 +64,13 @@
 <body>
   <header><div class="wrap top"><a class="brand" href="#top" aria-label="KifuClip — наверх"><span class="mark" aria-hidden="true"></span>KifuClip</a><nav aria-label="Навигация"><a href="#downloads">Скачать</a><a href="#changes">Изменения</a><a href="#history">Все выпуски</a></nav></div></header>
   <main id="top">
-    <div class="wrap hero"><div><h1>KifuClip <span>Редактор SGF для го</span></h1><p class="lead">Разбирайте партии, редактируйте варианты ходов и создавайте задачи по го. Установите KifuClip на Windows, macOS или Android.</p></div><div class="hero-art" aria-hidden="true"><div class="board"></div><div class="stone dark"></div><div class="stone light"></div></div></div>
+    <div class="wrap hero">
+      <div>
+        <h1>KifuClip <span>Редактор SGF для го</span></h1>
+        <p class="lead">Разбирайте партии, редактируйте варианты ходов и создавайте задачи по го. Установите KifuClip на Windows, macOS или Android.</p>
+      </div>
+      <img class="hero-image" src="kifuclip-desktop-mobile.jpg" width="1536" height="1024" alt="Стартовый экран KifuClip на мониторе и редактор партии го на смартфоне" fetchpriority="high">
+    </div>
     <!-- При публикации обновите версию, дату, ссылки и заметки в HTML, чтобы выпуск был доступен без JavaScript. -->
     <section id="downloads" class="wrap" aria-labelledby="downloads-heading">
       <h2 id="downloads-heading">Скачать KifuClip</h2>
