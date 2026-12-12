@@ -6,7 +6,7 @@
   <meta name="google-site-verification" content="UCmSP0sIt0hfSvJ7z5v779eNrtjXKgB9hvue-9llTMo" />
   <meta name="yandex-verification" content="67c8dc205930dd6a" />
   <meta name="theme-color" content="#b92332">
-  <meta name="description" content="KifuClip — редактор SGF для го. Разбирайте партии и варианты, превращайте фото доски в SGF, создавайте задачи и сохраняйте диаграммы.">
+  <meta name="description" content="KifuClip — редактор SGF для го. Разбирайте партии, создавайте задачи и сохраняйте диаграммы. В версии 1.0.9 доступен импорт фрагментов доски из фото.">
   <link rel="canonical" href="https://sanchello69.github.io/KifuClip-releases/">
   <link rel="icon" href="favicon.png" type="image/png" sizes="76x76">
   <title>KifuClip — скачать редактор SGF для Windows, macOS и Android</title>
@@ -25,7 +25,10 @@
     h1{font-size:clamp(55px,8vw,104px);letter-spacing:-.075em;line-height:.98;margin:19px 0 22px}
     h1 span{display:block;font-size:clamp(24px,4.5vw,45px);letter-spacing:-.045em;line-height:1.15;margin-top:12px}
     .lead{font-size:clamp(18px,2.2vw,22px);line-height:1.55;color:#51515b;max-width:650px;margin:0}
-    .hero-image{display:block;width:100%;height:auto;border:1px solid #e7e1d9;border-radius:20px;box-shadow:0 12px 32px #33201912}
+    .hero-visual{position:relative;aspect-ratio:3/2;margin:0;border:1px solid #e7e1d9;border-radius:20px;background:linear-gradient(145deg,#f3e8d8,#ded1bd);box-shadow:0 12px 32px #33201912}
+    .hero-screen{position:absolute;display:block;object-fit:cover;object-position:top;border:clamp(2px,.4vw,5px) solid #24211f;box-shadow:0 10px 24px #35241538}
+    .hero-desktop{top:50%;left:5%;width:76%;height:auto;aspect-ratio:1280/680;transform:translateY(-50%);border-radius:clamp(6px,1vw,12px)}
+    .hero-phone{right:5%;bottom:11%;width:23%;height:auto;aspect-ratio:390/680;border-radius:clamp(8px,1.3vw,16px)}
     section{padding:36px 0 72px}h2{font-size:clamp(31px,4vw,45px);letter-spacing:-.055em;margin:0 0 10px}p{line-height:1.6}.section-intro{color:#68656b;margin:0 0 25px}
     .release-band{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 18px;background:#24232a;color:#fff;padding:14px 18px;border-radius:14px;margin-top:18px}
     .release-band strong{font-size:19px;letter-spacing:-.025em}.release-band p{margin:3px 0 0;color:#c5c0c3;font-size:14px}.badge{display:inline-flex;align-items:center;white-space:nowrap;background:#ffffff1b;border:1px solid #ffffff31;border-radius:100px;padding:8px 13px;font-size:12px;font-weight:750}
@@ -67,9 +70,12 @@
     <div class="wrap hero">
       <div>
         <h1>KifuClip <span>Редактор SGF для го</span></h1>
-        <p class="lead">Разбирайте партии в го, редактируйте варианты ходов и создавайте задачи. Открывайте позиции из фото доски и сохраняйте диаграммы.</p>
+        <p class="lead">Разбирайте партии в го, создавайте задачи и сохраняйте диаграммы. В KifuClip 1.0.9 можно выбрать тему интерфейса и создать позицию SGF по фото всей доски или её фрагмента.</p>
       </div>
-      <img class="hero-image" src="kifuclip-desktop-mobile.jpg" width="1536" height="1024" alt="Стартовый экран KifuClip на мониторе и редактор партии го на смартфоне" fetchpriority="high">
+      <figure class="hero-visual" aria-label="Интерфейс KifuClip 1.0.9">
+        <img class="hero-screen hero-desktop" src="kifuclip-1.0.9-desktop.png" width="1280" height="900" alt="Стартовый экран KifuClip на компьютере в светлой теме" fetchpriority="high">
+        <img class="hero-screen hero-phone" src="kifuclip-1.0.9-mobile.png" width="390" height="844" alt="Стартовый экран KifuClip на телефоне в тёмной теме">
+      </figure>
     </div>
     <!-- При публикации обновите версию, дату, ссылки и заметки в HTML, чтобы выпуск был доступен без JavaScript. -->
     <section id="downloads" class="wrap" aria-labelledby="downloads-heading">
