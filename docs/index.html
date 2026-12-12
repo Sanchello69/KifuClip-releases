@@ -25,10 +25,12 @@
     h1{font-size:clamp(55px,8vw,104px);letter-spacing:-.075em;line-height:.98;margin:19px 0 22px}
     h1 span{display:block;font-size:clamp(24px,4.5vw,45px);letter-spacing:-.045em;line-height:1.15;margin-top:12px}
     .lead{font-size:clamp(18px,2.2vw,22px);line-height:1.55;color:#51515b;max-width:650px;margin:0}
-    .hero-visual{position:relative;aspect-ratio:3/2;margin:0;border:1px solid #e7e1d9;border-radius:20px;background:linear-gradient(145deg,#f3e8d8,#ded1bd);box-shadow:0 12px 32px #33201912}
-    .hero-screen{position:absolute;display:block;object-fit:cover;object-position:top;border:clamp(2px,.4vw,5px) solid #24211f;box-shadow:0 10px 24px #35241538}
-    .hero-desktop{top:48%;left:4%;width:70%;height:auto;aspect-ratio:1280/680;transform:translateY(-50%);border-radius:clamp(6px,1vw,12px)}
-    .hero-phone{right:4%;bottom:14%;width:21%;height:auto;aspect-ratio:390/680;border-radius:clamp(8px,1.3vw,16px)}
+    .hero-visual{position:relative;margin:0;overflow:hidden;border:1px solid #e7e1d9;border-radius:20px;box-shadow:0 12px 32px #33201912}
+    .hero-photo{display:block;width:100%;height:auto}
+    .hero-screen{position:absolute;display:block}
+    /* Области дисплеев на исходной фотографии 1536 × 1024. */
+    .hero-desktop{left:6.05%;top:14.94%;width:73.15%;height:59.78%;object-fit:cover;object-position:top;border-radius:.2%}
+    .hero-phone{left:82.24%;top:39.65%;width:13.41%;height:46.88%;border-radius:12% / 5.2%}
     section{padding:36px 0 72px}h2{font-size:clamp(31px,4vw,45px);letter-spacing:-.055em;margin:0 0 10px}p{line-height:1.6}.section-intro{color:#68656b;margin:0 0 25px}
     .release-band{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 18px;background:#24232a;color:#fff;padding:14px 18px;border-radius:14px;margin-top:18px}
     .release-band strong{font-size:19px;letter-spacing:-.025em}.release-band p{margin:3px 0 0;color:#c5c0c3;font-size:14px}.badge{display:inline-flex;align-items:center;white-space:nowrap;background:#ffffff1b;border:1px solid #ffffff31;border-radius:100px;padding:8px 13px;font-size:12px;font-weight:750}
@@ -72,9 +74,10 @@
         <h1>KifuClip <span>Редактор SGF для го</span></h1>
         <p class="lead">Разбирайте партии в го, создавайте задачи и сохраняйте диаграммы. В KifuClip 1.0.9 можно выбрать тему интерфейса и создать позицию SGF по фото всей доски или её фрагмента.</p>
       </div>
-      <figure class="hero-visual" aria-label="Интерфейс KifuClip 1.0.9">
-        <img class="hero-screen hero-desktop" src="kifuclip-1.0.9-desktop.png" width="1280" height="900" alt="Стартовый экран KifuClip на компьютере в светлой теме" fetchpriority="high">
-        <img class="hero-screen hero-phone" src="kifuclip-1.0.9-mobile.png" width="390" height="844" alt="Стартовый экран KifuClip на телефоне в тёмной теме">
+      <figure class="hero-visual" aria-label="Интерфейс KifuClip 1.0.9 на компьютере и Pixel 10">
+        <img class="hero-photo" src="kifuclip-desktop-mobile.jpg" width="1536" height="1024" alt="" fetchpriority="high">
+        <img class="hero-screen hero-desktop" src="kifuclip-1.0.9-desktop.png" width="1280" height="900" alt="Стартовый экран KifuClip на мониторе">
+        <img class="hero-screen hero-phone" src="kifuclip-1.0.9-pixel-10.jpg" width="401" height="900" alt="Стартовый экран KifuClip на Pixel 10">
       </figure>
     </div>
     <!-- При публикации обновите версию, дату, ссылки и заметки в HTML, чтобы выпуск был доступен без JavaScript. -->
