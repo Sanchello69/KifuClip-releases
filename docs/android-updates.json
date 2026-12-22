@@ -1,8 +1,8 @@
 {
   "ruStore": {
-    "mode": "soft"
+    "mode": "off"
   },
   "googlePlay": {
-    "mode": "soft"
+    "mode": "off"
   }
 }
