@@ -1,12 +1,10 @@
 {
   "ruStore": {
-    "mode": "off",
     "enabled": false,
     "softBelowVersionCode": 0,
     "hardBelowVersionCode": 0
   },
   "googlePlay": {
-    "mode": "off",
     "enabled": false,
     "softBelowVersionCode": 0,
     "hardBelowVersionCode": 0
