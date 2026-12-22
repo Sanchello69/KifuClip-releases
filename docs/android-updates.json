@@ -1,8 +1,14 @@
 {
   "ruStore": {
-    "mode": "off"
+    "mode": "off",
+    "enabled": false,
+    "softBelowVersionCode": 0,
+    "hardBelowVersionCode": 0
   },
   "googlePlay": {
-    "mode": "off"
+    "mode": "off",
+    "enabled": false,
+    "softBelowVersionCode": 0,
+    "hardBelowVersionCode": 0
   }
 }
